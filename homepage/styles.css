@@ -1,0 +1,28 @@
+/* Selector 1: Element Selector */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Selector 2: Class Selector */
+.navbar {
+    margin-bottom: 20px;
+}
+
+/* Selector 3: ID Selector */
+#feedback {
+    font-weight: bold;
+    color: #198754;
+}
+
+/* Selector 4: Descendant Selector */
+footer p {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Selector 5: Element Selector for headings */
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

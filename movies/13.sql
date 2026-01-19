@@ -1,0 +1,1 @@
+SELECT T1.name FROM people AS T1 JOIN stars AS T2 ON T1.id = T2.person_id WHERE T2.movie_id IN (SELECT T2.movie_id FROM people AS T1 JOIN stars AS T2 ON T1.id = T2.person_id WHERE T1.name = 'Kevin Bacon' AND T1.birth = 1958) AND T1.name != 'Kevin Bacon' GROUP BY T1.name;

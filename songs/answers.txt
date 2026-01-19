@@ -1,0 +1,20 @@
+* Characterizing the listeners audio aura *
+
+To characterize the audio aura from songs.db, I would calculate the average energy, valence and danceability of the listeners top 100 songs.
+For example, if the average values are as below:
+Energy: 0.75 (high energy, suggesting upbeat or intense songfs)
+Valence: 0.80 (very positive mood, happy or cheerful songs)
+Danceability: 0.65 (moderately danceable)
+From these averages, the listeners audio aura could be described as high energy and joyful with a moderately danceable vibe.
+
+
+* Limitations of this method *
+1. Ignores song diversity (eg: a playlist with both very sad and very happy songs might appear neutral)
+2. Doesn't weight listening frequency.
+3. Misses contexts like lyrics, genre, etc.
+
+
+* Proposed Improvements *
+1. Weighted averages by play count.
+2. Identify clusters of songs (eg: high energy happy vs low energy sad) to represent multiple prominent moods instead of one average.
+3. Added contexts like lyrics, genre, etc.

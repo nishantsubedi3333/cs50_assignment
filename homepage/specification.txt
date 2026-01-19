@@ -1,0 +1,21 @@
+HTML Tags Used:
+1. <nav> - Used for the main navigation bar.
+2. <div> - Used for dividing sections and Bootstrap grid columns.
+3. <ul> - Unordered list for navigation links and game features.
+4. <li> - List items within the unordered lists.
+5. <a> - Anchor tags for hyperlinks between pages.
+6. <h1> - Main headings on pages.
+7. <p> - Paragraphs for text content.
+8. <img> - Displaying the placeholder image for the game.
+9. <button> - Used for the mobile nav toggler and the JavaScript interaction.
+10. <footer> - Container for the copyright notice at the bottom.
+
+CSS Properties Used:
+1. background-color - To set the page background.
+2. font-family - To change the text font.
+3. margin-bottom - To create space below the navbar.
+4. color - To change text color.
+5. font-size - To adjust the size of footer text.
+
+Description:
+I used Bootstrap to create a responsive navigation bar and grid layout that works on mobile and desktop. I used JavaScript on the contact page to listen for a button click and display a dynamic confirmation message to the user.

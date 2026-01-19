@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: Time Complexity, It's slower than any other sorting method
+
+sort2 uses: Merge Sort
+
+How do you know?: Time complexity, The sorting is relatively faster
+
+sort3 uses: Selection Sort
+
+How do you know?: Time complexity and how the output is displayed

@@ -1,0 +1,1 @@
+SELECT T1.title FROM movies AS T1 JOIN stars AS T2 ON T1.id = T2.movie_id JOIN people AS T3 ON T2.person_id = T3.id JOIN stars AS T4 ON T1.id = T4.movie_id JOIN people AS T5 ON T4.person_id = T5.id WHERE T3.name = 'Bradley Cooper' AND T5.name = 'Jennifer Lawrence';
